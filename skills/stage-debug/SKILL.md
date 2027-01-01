@@ -47,6 +47,7 @@ Put these on one clock, in order:
 ## 4. Fix it in the right place
 
 A defect on one site is a Stage question until proven otherwise: if the fix is a guard,
-a policy or a timing, it goes into `voqalize.sdk.stage` or `@voqalize/stage` so every site
-gets it. Add a test that replays the failing sequence, cite the session id in the commit,
-and never quote the visitor's words or personal data in it.
+a policy or a timing inside `voqalize.sdk.stage` or `@voqalize/stage`, report it to
+Voqalize ([contact](https://voqalize.com/contact/)) with the session id rather than working around it on one site. For a fix in the
+app, add a test that replays the failing sequence, cite the session id in the commit, and
+never quote the visitor's words or personal data in it.

@@ -7,7 +7,7 @@ description: Add or change a Stage move (something the voice agent does on a pag
 
 A move is declared once, in the app's `scene.json` (the Stage Spec), and generated for
 the brain and the page. Never declare a move in Python or TypeScript by hand. The build
-contract is `design/stage.md`; read it if anything here is unclear.
+contract is [Stage](https://docs.voqalize.com/build/stage/) ([Markdown](https://docs.voqalize.com/build/stage.md)); read it if anything here is unclear.
 
 ## 1. Choose the class: it decides everything else
 
@@ -49,8 +49,8 @@ Never lower a class to make a move cueable. When unsure, choose the higher class
 }
 ```
 
-- `id`: `area.verb_or_noun`, unique. A kit's moves are named `<kit>.…`; check
-  `sdk/python/src/voqalize/sdk/stage/kits/` before writing one a kit already has, and take
+- `id`: `area.verb_or_noun`, unique. A kit's moves are named `<kit>.…`; check the kits on
+  [Stage](https://docs.voqalize.com/build/stage/) before writing one a kit already has, and take
   it with `"kits": [{"id": "commerce", "major": 1, "moves": [...]}]` instead.
 - `args`: `string` (default), `integer`, `number`, `boolean`, or `array`; `enum` for a
   closed set; `optional` (absent or null) or a `default`. Arguments name things the

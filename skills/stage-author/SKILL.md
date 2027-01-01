@@ -8,8 +8,9 @@ description: Add Stage to a developer's own web app (React or plain HTML) so a V
 The app keeps its own client (in the browser, a `PipecatClient` on
 `@voqalize/client-transport`) and its own brain. Stage adds a spec of
 what the agent may do (`scene.json`), the page's performers for those moves, and named
-events for the state the agent needs. The worked example is
-`sdk/python/examples/stage_shop/`; the contract is `design/stage.md`.
+events for the state the agent needs. The contract is
+[Stage](https://docs.voqalize.com/build/stage/) ([Markdown](https://docs.voqalize.com/build/stage.md)); the worked examples are the Stage demos in
+[Examples](https://docs.voqalize.com/overview/examples/).
 
 ## 1. Write the spec
 

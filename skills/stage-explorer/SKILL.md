@@ -28,8 +28,7 @@ knowledge only through `start_knowledge_edit` → `edit_knowledge` → `check_kn
 person.
 
 Publishing a Stage Spec inside a hosted agent's pack is not built yet (it waits for the next
-pack format): until then the spec lives beside the site's own brain or extension, as
-`demos/<site>/scene.json` does.
+pack format): until then the spec lives beside the site's own brain or extension.
 
 ## 2. Walk the site as a visitor would
 

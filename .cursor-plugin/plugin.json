@@ -6,7 +6,7 @@
   },
   "homepage": "https://docs.voqalize.com",
   "logo": ".claude-plugin/icon.png",
-  "repository": "https://github.com/voqalize/voqalize",
+  "repository": "https://github.com/voqalize/plugin",
   "license": "Apache-2.0",
   "keywords": [
     "voqalize",
