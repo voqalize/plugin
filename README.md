@@ -13,18 +13,51 @@ and connects the Voqalize MCP server at `https://app.voqalize.com/mcp/`.
 
 The MCP server asks you to sign in on first use.
 
-In Claude Code:
+## Install
+
+Claude Code:
 
 ```
 /plugin marketplace add voqalize/plugin
 /plugin install voqalize@voqalize
 ```
 
-Install and sign-in steps for every other coding agent are in
+Codex:
+
+```sh
+codex plugin marketplace add voqalize/plugin
+codex plugin add voqalize@voqalize
+```
+
+GitHub Copilot CLI:
+
+```sh
+copilot plugin marketplace add voqalize/plugin
+copilot plugin install voqalize@voqalize
+```
+
+Gemini CLI:
+
+```sh
+gemini extensions install https://github.com/voqalize/plugin
+```
+
+The skills alone, for any agent that reads skills (add `-a <agent>` to pick one):
+
+```sh
+npx skills add voqalize/plugin
+```
+
+Sign-in steps, and the setup for every other coding agent, are in
 [Use Voqalize from your coding agent](https://docs.voqalize.com/build/coding-agent/).
-Documentation: [docs.voqalize.com](https://docs.voqalize.com). This plugin is
-published to [voqalize/plugin](https://github.com/voqalize/plugin) from its
-source in [voqalize/voqalize](https://github.com/voqalize/voqalize/tree/main/plugins/voqalize).
+Documentation: [docs.voqalize.com](https://docs.voqalize.com).
+
+### Try the development version
+
+`main` is the released plugin. To try what has landed on `dev` before it is
+released, add `#dev` to the repository (`/plugin marketplace add voqalize/plugin#dev`,
+`npx skills add voqalize/plugin#dev`), or pass `--ref dev`
+(`gemini extensions install https://github.com/voqalize/plugin --ref dev`).
 
 ## Install the SDK
 
@@ -79,5 +112,18 @@ Your lockfile must then show these `integrity` values:
 To check against the registry, run `npm view @voqalize/client-transport@0.6.0 dist.integrity`
 and `npm view @voqalize/stage@0.2.0 dist.integrity`. Their dependencies are
 resolved when you install.
+
+## Contributing
+
+Pull requests target `dev`. `main` is released by fast-forwarding it to a `dev`
+commit, so it never gets a commit of its own. Before you open a pull request, run
+the checks CI runs:
+
+```sh
+python3 scripts/check.py
+claude plugin validate .
+```
+
+Rules for coding agents working in this repository are in [AGENTS.md](AGENTS.md).
 
 Licensed under the [Apache License 2.0](LICENSE).

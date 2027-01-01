@@ -6,7 +6,7 @@ description: Review a diff that touches Stage (a Stage Spec, a kit, a performer,
 # Reviewing a Stage change
 
 Read the diff, then check each item. Report only what is wrong, with the file and line,
-and why it fails in a call. `design/stage.md` is the contract.
+and why it fails in a call. [Stage](https://docs.voqalize.com/build/stage/) ([Markdown](https://docs.voqalize.com/build/stage.md)) is the contract.
 
 ## The spec
 
@@ -47,8 +47,7 @@ and why it fails in a call. `design/stage.md` is the contract.
 - [ ] Tools return within the tool budget; a read answers from the mirror.
 - [ ] The brain sends no acknowledgement of its own: the runtime acknowledges.
 
-## Prose (this repo is public)
+## Prose (when the repo is public)
 
 - [ ] No internal service names, organization or agent ids, secrets or node addresses.
-- [ ] A new term is in `design/lexicon.yaml` before it appears in docs.
 - [ ] The agent is called "the agent", not a persona's name, in docs.
