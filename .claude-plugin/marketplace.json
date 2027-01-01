@@ -1,0 +1,16 @@
+{
+  "$schema": "https://code.claude.com/schemas/marketplace.json",
+  "name": "voqalize",
+  "description": "The Voqalize plugin for coding agents.",
+  "owner": {
+    "name": "Voqalize",
+    "url": "https://voqalize.com"
+  },
+  "plugins": [
+    {
+      "name": "voqalize",
+      "source": "./",
+      "description": "Build Voqalize voice agents from your coding agent: playbooks for designing and building them, the Stage skills, and the Voqalize MCP server."
+    }
+  ]
+}
